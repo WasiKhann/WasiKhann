@@ -1,67 +1,19 @@
-# 👋 Hey there, I'm Wasi Khan!
+# Hi, I'm Wasi Khan
 
-I'm a data and AI engineer at an IT solutions firm specializing in fintech. Proficient in building robust pipelines and transforming raw data into actionable insights. I thrive on solving complex data challenges and creating scalable solutions that drive smarter business decisions.
+**Forward Deployed Engineer at Access Group · Karachi, Pakistan**
 
----
+I build AI and software products with enterprise customers. I like working from the first conversation about a workflow through building, integrating, and testing the software with the people who will use it.
 
-## 🌟 What I'm Up To
+## Selected work
 
-- 🚀 **Building**: Production-grade ETL pipelines with Python and Apache Airflow
-- 📊 **Visualizing**: Business insights in Power BI and Snowsight dashboards
-- ☁️ **Mastering**: Cloud data warehousing on Snowflake and AWS Redshift
-- 🤖 **Exploring**: Life and all it has to offer.
+- **AI data platform.** Built a platform that lets business teams query enterprise data in plain English. I worked on natural-language-to-SQL with ClickHouse, semantic search, reranking, and LLM evaluations.
+- **Orbit loyalty platform.** Built Rust APIs used by a dealer platform and mobile app to award loyalty points, and set up CI/CD for an air-gapped environment. [Public Orbit post](https://www.linkedin.com/feed/update/urn:li:activity:7534704261562204161/)
+- **Bank GRC rollout.** Took a governance, risk, and compliance implementation from requirements to user acceptance testing. I trained the bank's risk and governance teams using workflows they already knew.
 
----
+## Public project
 
-## 🚀 Highlighted Projects
+**[Notion-to-Discord Pipeline](https://github.com/WasiKhann/Notion_to_Discord-Pipeline)** sends curated Notion content to Discord on a schedule. It uses Playwright, Python, and GitHub Actions, with separate delivery streams and a history file to reduce repeat posts.
 
-### 📈 [Data Analytics Portfolio](https://github.com/WasiKhann/Data-Analytics-Portfolio)  
-Business problem-solving through data
-- Reduced e-commerce cancellation rates by 45% through root-cause analysis
-- Boosted rental occupancy rates by 30% via data-driven pricing strategies
-- Developed Power BI dashboards for student success metrics and retention
+I'm usually working with Rust, Python, SQL, React, or Docker. I'm also keeping a running list of Karachi's best shawarma.
 
-### 🌾 [AgriFlow DWH](https://github.com/WasiKhann/Agriculture-Data-Warehouse-ETL-Pipeline-Snowflake)  
-Cloud data warehouse pipeline for agricultural analytics
-- Implemented **star schema modeling** and SQL-based ETL in Snowflake
-- Developed interactive dashboards tracking KPIs like yield/acre and soil quality
-- Automated data validation for consistent analytics readiness
-
-### 🤖 [Daily Scraper Automation](https://github.com/WasiKhann/Daily-Scraper-Automation-Pipeline)  
-Production-grade content delivery pipeline
-- Built end-to-end ETL workflow with **Playwright** and **GitHub Actions**
-- Automated daily extraction of 100+ records from Notion to Email/Telegram
-- Implemented custom parsing algorithms for unstructured text transformation
-
----
-
-## 🎓 Beyond Data
-
-- 👨‍💻 **Campus Lead @ Notion IBA**: Established university society and organized events for 2000+ attendees
-- 🌍 **Emulator/Jailbreak Enthusiast**: I love to emulate and jailbreak gaming consoles
-
----
-
-## 🛠️ Tech Stack
-
-- **Data Engineering**: Python, SQL, Apache Airflow, GitHub Actions, Playwright
-- **Cloud & Warehousing**: Snowflake, AWS (Redshift/Glue/S3), BigQuery, Dimensional Modeling
-- **BI & Visualization**: Power BI (Advanced), Snowsight, Looker Studio, Tableau
-
----
-
-## 🌐 Let's Connect!
-
-I'm always open to discussing data pipelines, analytics challenges, or potential collaborations.
-
-- 💼 **LinkedIn**: [Wasi Khan](https://www.linkedin.com/in/wasi-khann/)
-- 📧 **Email**: [wasitahirkhan@gmail.com](mailto:wasitahirkhan@gmail.com)
-
----
-
-## 💬 Fun Facts
-
-- 🎾 Recently became a **padel fanatic** - always up for a match!
-- 🌯 **Shawarma connoisseur** on a mission to find Karachi's best shawarma(reach out on LinkedIn to know my current rankings)
-
-Feel free to explore my repositories or reach out to chat about all things data!
+[Find me on LinkedIn](https://www.linkedin.com/in/wasi-khann/)
